@@ -17,4 +17,6 @@ Claro está, que tanto _true_, como _false_ están reservadas como booleanas, pe
 
 Como observamos, el programa no detecta _treu_, por lo tanto al _if_ no estar recibiendo un elemento booleano, directamente el cuadro nos indica que hay un error de sintaxis.
 
-**3)** Aquí observamos un ejemplo con la sentencia _while_.
+**3)** Aquí observamos un ejemplo con la sentencia _while_. Observamos que recibe una sentencia booleana y que el análisis se completa correctamente.
+
+<a href="https://ibb.co/L6K1wZk"><img src="https://i.ibb.co/zbdZc4n/Captura-de-pantalla-1575.png" alt="Captura-de-pantalla-1575" border="0"></a>
