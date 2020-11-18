@@ -22,3 +22,6 @@ En la imagen se observa cómo reservamos ciertas estructuras sintácticas para q
 <a href="https://ibb.co/PWBwGM7"><img src="https://i.ibb.co/xgVJqYp/Captura-de-pantalla-1584.png" alt="Captura-de-pantalla-1584" border="0"></a>
 
 **3)** **rsyntaxtextarea-3.1.1.jar**
+Esta librería nos ayuda a poner efectos en el text area. Como mostrar los números de línea del archivo, o poner color a las distintas palabras reservadas y de más caracteres. La librería, de hecho, permite colorear las palabras en base a los léxicos utilizados en distintos lenguajes. Para este ejemplo al ser el que creamos un lenguaje similar a Java, seleccionamos esa opción, teniendo como resultado lo mostrado en las imágenes.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/gjYFmF5/Captura-de-pantalla-1586.png" alt="Captura-de-pantalla-1586" border="0"></a>
